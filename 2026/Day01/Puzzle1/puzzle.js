@@ -34,7 +34,7 @@ for (const [value, count] of Object.entries(frequency)) {
   }
 }
 
-console.log("Most common values: " + minHeap.toArray());
+console.log("Most common values: ", minHeap.toArray());
 
 let result = 1;
 for (const item of minHeap.toArray()) {
