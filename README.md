@@ -3,7 +3,8 @@
 <p>
   <a href="https://adventofcode.com/about">Advent of Code</a> is an advent calendar comprising a series of small programming puzzles suitable for a variety of skill levels, which can be solved using any programming language. I've always loved puzzles, so being able to combine them with programming is the perfect nerdy way to have fun. It also helps you to gain a better understanding of programming languages and experience new ones.
 
-  This repository contains my solutions from over the years, so feel free to have a look around!
+This repository contains my solutions from over the years, so feel free to have a look around!
+
 </p>
 
 <p align="center">~ · ~</p>
@@ -34,6 +35,14 @@
   <sub>2 / 12 days · 4 ⭐ · JavaScript</sub>
 </div>
 
+<br/>
+
+<div>
+  <strong>⌇ 2026</strong><br/>
+  <code>✦✧✧✧✧✧✧✧✧✧✧✧</code><br/>
+  <sub>1 / 12 days · 1 ⭐ · JavaScript</sub>
+</div>
+
 <p align="center">~ · ~</p>
 
-<p align="right">Total ✦ 48 ⭐</p>
+<p align="right">Total ✦ 49 ⭐</p>
