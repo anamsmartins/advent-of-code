@@ -1,4 +1,4 @@
-// Day 1 Puzzle 1
+// Day 1 Puzzle 2
 import { readInput } from "../../utils.js";
 import { MaxPriorityQueue } from "@datastructures-js/priority-queue";
 
